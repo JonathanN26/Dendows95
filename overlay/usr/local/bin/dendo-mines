@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if command -v gnome-mines >/dev/null 2>&1; then
+  exec gnome-mines "$@"
+fi
+if command -v gnomine >/dev/null 2>&1; then
+  exec gnomine "$@"
+fi
+printf 'No mines binary is installed.\n' >&2
+exit 1

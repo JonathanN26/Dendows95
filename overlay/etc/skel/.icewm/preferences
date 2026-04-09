@@ -1,0 +1,35 @@
+TaskBarShowClock=1
+TaskBarShowCPUStatus=0
+TaskBarShowAPMStatus=0
+TaskBarAtTop=0
+TaskBarDoubleHeight=0
+TaskBarShowWorkspaces=0
+ClickToFocus=1
+RaiseOnClickClient=1
+FocusOnAppRaise=1
+AutoRaise=0
+AutoReloadMenus=1
+MenuMouseTracking=0
+QuickSwitchToAllWorkspaces=0
+ShowEllipsis=1
+WallPaper="/usr/share/backgrounds/dendows95/teal-horizon.svg"
+DesktopBackgroundColor="#008080"
+ColorActiveTitleBar="#000080"
+ColorActiveTitleBarText="#ffffff"
+ColorNormalTitleBar="#c0c0c0"
+ColorNormalTitleBarText="#000000"
+ColorActiveBorder="#000080"
+ColorNormalBorder="#c0c0c0"
+ColorDefaultTaskBar="#c0c0c0"
+ColorDefaultTaskBarText="#000000"
+ColorClock="#c0c0c0"
+ColorClockText="#000000"
+ColorQuickSwitch="#c0c0c0"
+ColorQuickSwitchText="#000000"
+ColorWorkspaceButton="#c0c0c0"
+ColorWorkspaceButtonText="#000000"
+TitleFontName="Liberation Sans:bold:size=10"
+MenuFontName="Liberation Sans:size=10"
+StatusFontName="Liberation Sans:size=10"
+QuickSwitchFontName="Liberation Sans:bold:size=10"
+NormalButtonFontName="Liberation Sans:size=10"

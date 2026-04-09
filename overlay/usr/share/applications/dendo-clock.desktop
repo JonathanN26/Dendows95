@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Clock
+Exec=/usr/local/bin/dendo-clock
+Icon=/usr/share/pixmaps/dendows95/clock.svg
+Terminal=false
+Categories=Utility;Clock;

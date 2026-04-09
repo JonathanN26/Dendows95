@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo DOS Prompt
+Exec=/usr/local/bin/dendo-dos-prompt
+Icon=/usr/share/pixmaps/dendows95/terminal.svg
+Terminal=false
+Categories=System;TerminalEmulator;

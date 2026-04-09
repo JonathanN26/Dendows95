@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# shellcheck source=/dev/null
+source /usr/local/lib/dendows95/common.sh
+
+ACTION="$(zenity --list --title 'Shut Down Dendows' --width 360 --height 260 --column 'Action' 'Shut down' 'Restart' 'Log off' --text 'What do you want Dendows to do?')"
+case "$ACTION" in
+  'Shut down')
+    exec sudo /usr/local/lib/dendows95/power-action poweroff
+    ;;
+  'Restart')
+    exec sudo /usr/local/lib/dendows95/power-action reboot
+    ;;
+  'Log off')
+    exec sudo /usr/local/lib/dendows95/power-action logout
+    ;;
+  *)
+    exit 0
+    ;;
+esac

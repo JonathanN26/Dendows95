@@ -1,0 +1,21 @@
+prog "Dendo Explorer" folder /usr/local/bin/dendo-explorer
+prog "DendoPad" document /usr/local/bin/dendo-pad
+prog "DendoWrite" document /usr/local/bin/dendo-write
+prog "DendoPaint" paint /usr/local/bin/dendo-paint
+prog "DendoCalc" calc /usr/local/bin/dendo-calc
+separator
+menu "Programs" folder {
+  prog "Dendo Media Player" media /usr/local/bin/dendo-media-player
+  prog "Dendo CD Player" media /usr/local/bin/dendo-cd-player
+  prog "Dendo Sound Recorder" audio /usr/local/bin/dendo-sound-recorder
+  prog "Dendo DOS Prompt" terminal /usr/local/bin/dendo-dos-prompt
+  prog "Dendo Mines" game /usr/local/bin/dendo-mines
+  prog "Dendo Solitaire" game /usr/local/bin/dendo-solitaire
+  prog "Dendo Clock" clock /usr/local/bin/dendo-clock
+}
+separator
+prog "Dendo Run" run /usr/local/bin/dendo-run
+prog "Dendo Control Panel" control /usr/local/bin/dendo-control-panel
+prog "Dendo My Computer" computer /usr/local/bin/dendo-my-computer
+prog "Dendo Recycle Bin" trash /usr/local/bin/dendo-recycle-bin
+prog "Shut Down Dendows" power /usr/local/bin/dendo-shutdown

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Run
+Exec=/usr/local/bin/dendo-run
+Icon=/usr/share/pixmaps/dendows95/run.svg
+Terminal=false
+Categories=System;

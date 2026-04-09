@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+install -d -m 0755 /var/lib/dendows95
+touch /var/lib/dendows95/disable-gui
+systemctl set-default multi-user.target
+systemctl isolate multi-user.target || systemctl stop lightdm || true

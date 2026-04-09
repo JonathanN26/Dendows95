@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=DendoPaint
+Exec=/usr/local/bin/dendo-paint
+Icon=/usr/share/pixmaps/dendows95/paint.svg
+Terminal=false
+Categories=Graphics;RasterGraphics;

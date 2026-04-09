@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+action="${1:-}"
+user_name="${SUDO_USER:-dendo}"
+
+case "$action" in
+  poweroff)
+    exec systemctl poweroff
+    ;;
+  reboot)
+    exec systemctl reboot
+    ;;
+  logout)
+    exec loginctl terminate-user "$user_name"
+    ;;
+  *)
+    printf 'Unsupported power action: %s\n' "$action" >&2
+    exit 1
+    ;;
+esac

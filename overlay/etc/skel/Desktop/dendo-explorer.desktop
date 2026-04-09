@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Explorer
+Exec=/usr/local/bin/dendo-explorer
+Icon=/usr/share/pixmaps/dendows95/folder.svg
+Terminal=false
+Categories=FileManager;System;

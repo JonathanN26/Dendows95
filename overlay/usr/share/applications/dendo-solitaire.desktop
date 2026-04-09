@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Solitaire
+Exec=/usr/local/bin/dendo-solitaire
+Icon=/usr/share/pixmaps/dendows95/cards.svg
+Terminal=false
+Categories=Game;CardGame;

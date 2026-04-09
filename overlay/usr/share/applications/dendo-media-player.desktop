@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Media Player
+Exec=/usr/local/bin/dendo-media-player
+Icon=/usr/share/pixmaps/dendows95/media.svg
+Terminal=false
+Categories=AudioVideo;Player;

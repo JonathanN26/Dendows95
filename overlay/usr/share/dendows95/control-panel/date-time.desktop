@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Date and Time
+Exec=/usr/local/bin/dendo-date-time
+Icon=/usr/share/pixmaps/dendows95/clock.svg
+Terminal=false

@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+exec xterm -fa 'Liberation Mono' -fs 10 -bg black -fg '#c0c0c0' -title 'Dendo DOS Prompt' "$@"

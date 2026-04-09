@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Volume Control
+Exec=/usr/local/bin/dendo-sound-mixer
+Icon=/usr/share/pixmaps/dendows95/audio.svg
+Terminal=false

@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if command -v abiword >/dev/null 2>&1; then
+  exec abiword "$@"
+fi
+if command -v calligrawords >/dev/null 2>&1; then
+  exec calligrawords "$@"
+fi
+if command -v libreoffice >/dev/null 2>&1; then
+  exec libreoffice --writer "$@"
+fi
+printf 'No supported rich text editor is installed.\n' >&2
+exit 1

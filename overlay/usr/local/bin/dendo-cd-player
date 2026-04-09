@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# shellcheck source=/dev/null
+source /usr/local/lib/dendows95/common.sh
+
+if [[ ! -b /dev/sr0 ]]; then
+  msg_info 'Dendo CD Player' 'No virtual CD drive is attached. Add an ISO or virtual optical device in VMware and try again.'
+  exit 0
+fi
+exec mpv cdda:// --cdrom-device=/dev/sr0

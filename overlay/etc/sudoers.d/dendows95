@@ -1,0 +1,2 @@
+Defaults:dendo !requiretty
+dendo ALL=(root) NOPASSWD: /usr/local/lib/dendows95/disable-gui-mode, /usr/local/lib/dendows95/enable-gui-mode, /usr/local/lib/dendows95/power-action *, /usr/local/lib/dendows95/report-gui-status

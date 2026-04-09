@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# shellcheck source=/dev/null
+source /usr/local/lib/dendows95/common.sh
+
+COMMAND="$(entry_prompt 'Dendo Run' 'Type the name of a program, folder, document, or command to open.' '')"
+if [[ -z "$COMMAND" ]]; then
+  exit 0
+fi
+
+bash -lc "$COMMAND" >/tmp/dendows95-run.log 2>&1 &

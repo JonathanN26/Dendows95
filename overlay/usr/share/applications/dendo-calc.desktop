@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=DendoCalc
+Exec=/usr/local/bin/dendo-calc
+Icon=/usr/share/pixmaps/dendows95/calc.svg
+Terminal=false
+Categories=Utility;Calculator;

@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# shellcheck source=/dev/null
+source /usr/local/lib/dendows95/common.sh
+
+if ! arecord -l >/dev/null 2>&1; then
+  msg_info 'Dendo Sound Recorder' 'No recording device is available. Enable a virtual microphone or pass through an input device.'
+  exit 0
+fi
+
+TARGET_DIR="$HOME/My Documents/Recordings"
+mkdir -p "$TARGET_DIR"
+STAMP="$(date +%Y%m%d-%H%M%S)"
+OUTPUT_FILE="$TARGET_DIR/DendoRecording-$STAMP.wav"
+
+if ! msg_question 'Dendo Sound Recorder' "Start recording to\n$OUTPUT_FILE\n\nSelect Yes to begin. Press OK in the next dialog to stop."; then
+  exit 0
+fi
+
+arecord -f cd "$OUTPUT_FILE" >/tmp/dendows95-arecord.log 2>&1 &
+REC_PID=$!
+msg_info 'Dendo Sound Recorder' 'Recording in progress. Select OK to stop.'
+kill -INT "$REC_PID" >/dev/null 2>&1 || true
+wait "$REC_PID" || true
+
+if msg_question 'Dendo Sound Recorder' 'Recording saved. Play it now?'; then
+  aplay "$OUTPUT_FILE" >/dev/null 2>&1 || true
+fi

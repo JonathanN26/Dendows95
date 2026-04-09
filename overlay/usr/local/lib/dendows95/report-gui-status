@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+show_command() {
+  local title="$1"
+  shift
+
+  printf '=== %s ===\n' "$title"
+  if ! "$@"; then
+    printf '[dendows95][warn] command failed: %s\n' "$*" >&2
+  fi
+  printf '\n'
+}
+
+show_command 'Default Target' systemctl get-default
+show_command 'LightDM Enablement' systemctl is-enabled lightdm
+show_command 'LightDM Status' systemctl status lightdm --no-pager
+show_command 'LightDM Journal' journalctl -b -u lightdm --no-pager
+show_command 'Root Mount State' findmnt -no SOURCE,FSTYPE,OPTIONS /
+show_command 'Writable Runtime Paths' ls -ld /tmp /var/tmp /var/log/lightdm /var/cache/lightdm /var/lib/lightdm /var/lib/lightdm/data
+show_command 'Systemd GUI Symlinks' ls -l /etc/systemd/system/default.target /etc/systemd/system/display-manager.service /etc/systemd/system/graphical.target.wants/lightdm.service
+show_command 'GUI Lock Files' bash -lc 'ls -ld /var/lib/dendows95; if [[ -e /var/lib/dendows95/disable-gui ]]; then ls -l /var/lib/dendows95/disable-gui; else printf "disable-gui: absent\n"; fi'
+show_command 'PCManFM Session Log' bash -lc 'if [[ -f /tmp/dendows95-pcmanfm.log ]]; then cat /tmp/dendows95-pcmanfm.log; else printf "pcmanfm log: absent\n"; fi'

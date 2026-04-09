@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+LOCK_FILE=/var/lib/dendows95/disable-gui
+if [[ -f "$LOCK_FILE" ]]; then
+  printf 'Dendows95 GUI mode is locked. Remove %s or run enable-gui-mode to restore the desktop.\n' "$LOCK_FILE" >&2
+  exit 1
+fi

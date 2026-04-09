@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=DendoPad
+Exec=/usr/local/bin/dendo-pad
+Icon=/usr/share/pixmaps/dendows95/document.svg
+Terminal=false
+Categories=Utility;TextEditor;

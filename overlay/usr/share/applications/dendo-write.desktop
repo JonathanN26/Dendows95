@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=DendoWrite
+Exec=/usr/local/bin/dendo-write
+Icon=/usr/share/pixmaps/dendows95/document-write.svg
+Terminal=false
+Categories=Office;WordProcessor;

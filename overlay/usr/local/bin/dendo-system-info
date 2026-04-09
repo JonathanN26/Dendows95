@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+exec xterm -fa 'Liberation Mono' -fs 10 -bg black -fg '#c0c0c0' -title 'Dendo System' -e bash -lc 'uname -a; printf "\n"; lsb_release -a 2>/dev/null || cat /etc/os-release; printf "\nDisk usage:\n"; df -h /; printf "\nPress Enter to close..."; read -r'

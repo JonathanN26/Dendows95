@@ -1,0 +1,5 @@
+prog "Dendo Explorer" folder /usr/local/bin/dendo-explorer
+prog "DendoPad" document /usr/local/bin/dendo-pad
+prog "DendoPaint" paint /usr/local/bin/dendo-paint
+prog "DendoCalc" calc /usr/local/bin/dendo-calc
+prog "Dendo DOS Prompt" terminal /usr/local/bin/dendo-dos-prompt

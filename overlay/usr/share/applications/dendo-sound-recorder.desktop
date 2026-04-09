@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Sound Recorder
+Exec=/usr/local/bin/dendo-sound-recorder
+Icon=/usr/share/pixmaps/dendows95/audio.svg
+Terminal=false
+Categories=AudioVideo;Recorder;

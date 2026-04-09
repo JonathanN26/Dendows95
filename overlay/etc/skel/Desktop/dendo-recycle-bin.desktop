@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Recycle Bin
+Exec=/usr/local/bin/dendo-recycle-bin
+Icon=/usr/share/pixmaps/dendows95/trash.svg
+Terminal=false
+Categories=System;

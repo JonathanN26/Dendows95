@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Desktop management is started by /usr/local/bin/dendo-session.
+true

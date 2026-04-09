@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Shut Down Dendows
+Exec=/usr/local/bin/dendo-shutdown
+Icon=/usr/share/pixmaps/dendows95/power.svg
+Terminal=false
+Categories=System;

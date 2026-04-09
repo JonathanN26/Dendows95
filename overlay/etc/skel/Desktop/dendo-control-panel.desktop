@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Control Panel
+Exec=/usr/local/bin/dendo-control-panel
+Icon=/usr/share/pixmaps/dendows95/control.svg
+Terminal=false
+Categories=Settings;System;

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo System
+Exec=/usr/local/bin/dendo-system-info
+Icon=/usr/share/pixmaps/dendows95/computer.svg
+Terminal=false

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Dendo Display
+Exec=/usr/local/bin/dendo-display-info
+Icon=/usr/share/pixmaps/dendows95/control.svg
+Terminal=false
